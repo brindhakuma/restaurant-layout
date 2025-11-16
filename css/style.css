@@ -1,0 +1,854 @@
+body{
+    min-width: 1400px;
+    margin: 0 auto;
+    background-color: #F5EBDC;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+header{
+    background-color: #BC9A61;
+    padding: 8px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    font-size: large;
+    font-weight: 550;
+    color: white;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+.heading{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(215, 205, 192);
+}
+.text a{
+    text-decoration: none;
+    color: black;
+}
+.icons img{
+    width: 40px;
+}
+.icons{
+    margin-top: 30px;
+    display: flex;
+    gap: 35px;
+}
+.profile img{
+    width: 100px;
+}
+.searchbox input{
+    padding: 15px;
+    width: 450px;
+    border: none;
+    border-radius: 25px;
+    height: 60px;
+}
+.logo{
+    line-height: 0.5;
+    color: white;
+}
+.searchbox{
+    margin-top: 20px;
+    display: flex;
+}
+.searchbox img{
+    position: relative;
+    left: -30px;
+    top: 20px;
+}
+.searchbox input::placeholder{
+    font-size: large;
+    font-weight: 550;
+    color: black;
+}
+.candles img{
+    height: 30%;
+    width: 100%;
+}
+.candles{
+    margin-top: 25px;
+    position: relative;
+}
+.candles p{
+    position: absolute;
+    top: 90px;
+    left: 400px;
+    font-size: 35px;
+    color: white;
+    font-weight: 550;
+    letter-spacing: 3.5px;
+}
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.track {
+  display: flex;
+   gap: 50px;
+  animation: scroll 10s linear infinite;
+}
+
+.track img {
+  width: 600px;
+  height: 350px;
+  border-radius: 15px;
+}
+.track p{
+    font-size: 30px;
+}
+.works p{
+    font-size: 25px;
+    font-weight: 600;
+}
+.cutlery{
+    text-align: center;
+}
+.works{
+    display: flex;
+    justify-content: space-around;
+}
+.restaurant img{
+    height: 350px;
+    width: 100%;
+    position: relative;
+}
+.restaurant p{
+    position: absolute;
+    color: white;
+    font-weight: 550;
+    letter-spacing: 2.5px;
+    font-size: 35px;
+    top: 1450px;
+    left: 650px;
+}
+.reviews{
+    display: flex;
+    justify-content: space-around;
+    background-color: #BC9A61;
+    padding: 20px;
+}
+.reviews img{
+    width: 70px;
+}
+.customers{
+    line-height: 0.01;
+}
+.customers p{
+    font-size: large;
+    color: white;
+}
+.frames{
+    display: flex;
+    gap: 100px;  
+    height: 350px;
+}
+.frames iframe{
+    height: 300px;
+    position: relative;
+    margin: 10px;
+}
+.offer{
+    margin-top: 105px;
+}
+.map{
+    position: absolute;
+    top: 2205px;
+    color: rgb(200, 123, 28);
+    font-weight: 600;
+    left: 70px;
+}
+.onebtn{
+    border: none;
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    background-color:white;
+    font-size: large;
+    font-weight: 600;
+}
+.twobtn{
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: #BC9A61;
+    font-size: large;
+    font-weight: 600;
+    color: white;
+}
+.offer p{
+    font-size: 30px;
+    font-weight: 800;
+}
+.footone{
+    display: flex;
+    justify-content: space-around;
+}
+.footone ul{
+    list-style: none;
+    line-height: 2;
+    font-size: large;
+
+}
+.cities{
+    display: flex;
+    justify-content: space-around;
+}
+.cities ul{
+    list-style: none;
+    line-height: 2;
+    font-size: large;
+}
+.social{
+    display: flex;
+    gap: 50px;
+}
+.totalfooter{
+    display: flex;
+    justify-content: space-around;
+    padding-left: 450px;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    font-size: larger;
+}
+.policies{
+    background-color: #BC9A61;
+    color: white;
+}
+.buffet{
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    padding: 25px;
+}
+.italian{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.hotelimg img{
+   width: 100%;
+    height: 360px;
+}
+.red{
+    margin-top: 25px;
+}
+.conditions{
+    width: 50%;
+    font-size: 20px;
+    background-color: white;
+    padding: 15px;
+}
+.conditionsone{
+     width: 50%;
+    font-size: 17px;
+    background-color: white;
+    padding: 15px;
+    height: 330px;
+}
+.grant{
+    display: flex;
+    justify-content: space-between;
+}
+.grant img{
+    width: 25px;
+    height: 25px;
+}
+.secondpage img{
+    width: 100%;
+}
+.food img{
+    height: 450px;
+    width: 100%;
+}
+.spots{
+    font-size: larger;
+    line-height: 2;
+    padding: 15px;
+}
+.aboutus{
+    font-size: 25px;
+    line-height: 1.5;
+    padding: 15px;
+}
+.about img{
+    width: 100%;
+}
+.contactus{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 550;
+    letter-spacing: 2.5px;
+    gap: 24px;
+}
+.contactus p,img{
+    text-align: center;
+}
+.contactus img{
+    margin-top: 25px;
+    width: 40px;
+}
+.forms{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 20px;
+    background-color: white;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+.fullform{
+    display: inline-block;
+    padding-left: 470px;
+}
+
+.forms input{
+    border: 1px solid #BC9A61;
+    padding: 10px;
+    border-radius: 10px;
+}
+.forms textarea{
+     border: 1px solid #BC9A61;
+    padding: 10px;
+    border-radius: 10px;
+}
+.forms button{
+  border: 1px solid #BC9A61;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;   
+    background-color: #BC9A61;
+    color: white;
+    font-size: large;
+    font-weight: 550;
+}
+.contactme img{
+    width: 100%;
+}
+.help{
+    font-size: large;
+    line-height: 2;
+    padding: 15px;
+    letter-spacing: 2px;
+}
+.helpme img{
+    width: 100%;
+}
+.branch{
+    display: flex;
+    justify-content: space-around;
+}
+.branch ul{
+    list-style: none;
+    padding: 15px;
+}
+.office{
+    font-size: large;
+    font-weight: 600;
+}
+.branch ul li{
+    line-height: 1.5;
+}
+.scroll img{
+    width: 100%;
+}
+.perfect{
+    background-color: white;
+    width: 400px;
+    border-radius: 15px;
+}
+.perfect img{
+    width: 400px;
+}
+.perfect .dark{
+    font-size: 25px;
+    font-weight: 550;
+    text-align: center;
+}
+.perfect .light{
+    font-size: large;
+    text-align: center;
+}
+.buffetone{
+    padding: 4px;
+}
+.resorts{
+    display: grid;
+    grid-template-columns: repeat(3,400px);
+    justify-content: space-around;
+    row-gap: 50px;
+    margin-bottom: 25px; 
+}
+.extradetails{
+    margin-top: 50px;
+}
+.overviewbtn{
+    display: flex;
+    margin-top: -52px;
+    justify-content: space-between;
+}
+.overbtn button{
+    width: 715px;
+    height: 70px;
+    font-size: larger;
+    font-weight: 600;
+    cursor: pointer;
+}
+.overbtnone button{
+    width: 795px;
+      height: 70px;
+        font-size: larger;
+    font-weight: 600;
+    cursor: pointer;
+}
+.location iframe{
+    width: 320px;
+    height: 250px;
+    position: relative;
+}
+.mohali{
+    display: flex;
+    justify-content: space-around;
+    font-size: large;
+    margin-bottom: 25px;
+    margin-top: 50px;
+}
+.mapone{
+    position: absolute;
+    top: 1090px;
+    line-height: 1.5px;
+    color: #c98003;
+    left: 1030px;
+}
+.approx button{
+    width: 320px;
+    padding: 15px;
+    background-color: #BC9A61;
+    border: none;
+    font-size: larger;
+    color: white;
+    font-weight: 550;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.movement ul{
+    display: flex;
+    color: black;
+    justify-content: space-around;
+    font-size: larger;
+    align-items: center;
+}
+.beverage{
+    background-color: white;
+}
+.desk{
+    background-color: #BC9A61;
+    padding: 25px;
+    display: inline-block;
+    color: white;
+    border-radius: 10px;
+}
+.brownieice img{
+    width: 400px;
+}
+.brownieice{
+    margin-bottom: 25px;
+   
+}
+.amount{
+    background-color: white;
+    display: block;
+    width: 400px;
+    margin-top: -27px;
+     border-radius: 15px;
+}
+.course img{
+    width: 25px;
+    padding-left: 350px;
+}
+.pannacotta p{
+    font-size: x-large;
+    font-weight: 550;
+}
+.pannacotta{
+    margin-top: -45px;
+    padding-left: 100px;
+}
+.pannacotta button{
+    width: 200px;
+    padding: 20px;
+    border: none;
+    background-color: #BC9A61;
+    color: white;
+    font-size: larger;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.addmore a{
+    text-decoration: none;
+    color: black;
+}
+.sand a{
+    text-decoration: none;
+    color: black;
+}
+.tablemenu a{
+    text-decoration: none;
+}
+.proceedpay button{
+    cursor: pointer;
+}
+.tablemenu button{
+    cursor: pointer;
+}
+.forms button{
+    cursor: pointer;
+}
+.course{
+    margin-top: 25px;
+}
+.applepie{
+    display: grid;
+    grid-template-columns: repeat(3,400px);
+    gap: 25px;
+    row-gap: 25px;
+    justify-content: space-around;
+}
+.showbtn{
+    border: none;
+    padding: 15px;
+    width: 250px;
+    background-color: #BC9A61;
+    color: white;
+    font-size: larger;
+    border-radius: 10px;
+}
+.morebtn{
+    text-align: center;
+    margin-bottom: 25px;
+}
+.briyani img{
+    width: 340px;
+}
+.briyani{
+    display: flex;
+}
+.sand img{
+    width: 25px;
+    padding-left: 250px;
+}
+.sand{
+    background-color: white;
+    padding: 20px;
+}
+.tablemenu ul{
+    list-style: none;
+}
+.tablemenu button{
+    border: none;
+    padding: 15px;
+    background-color: #BC9A61;
+    color: white;
+    font-size: larger;
+    border-radius: 10px;
+}
+.totally{
+    display: flex;
+    justify-content: space-between;
+}
+.reservetopay img{
+    width: 100%;
+}
+.glasses{
+    font-size: x-large;
+    font-weight: 600;
+    text-align: center;
+    background-color: #BC9A61;
+    color: white;
+    padding: 37px;
+    margin-top: -105px;
+    z-index: 9999;
+    position: relative;
+    
+}
+.samosa{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-bottom: 25px;
+}
+.samosa input{
+    border: 1px solid #BC9A61;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+}
+.sheet input{
+    border: 1px solid #BC9A61;
+    padding: 10px;
+    border-radius: 10px;
+    width: 250px;
+}
+.sheet img{
+    position: relative;
+    left: -25px;
+}
+.sheet input::placeholder{
+    color: black;
+    font-weight: 550;
+}
+.sheet{
+    margin-top: 25px;
+    padding-left: 400px;
+}
+.samosa label{
+    color: #b28537;
+}
+.samosa button{
+    border: none;
+    width: 250px;
+    background-color: #BC9A61;
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 10px;
+}
+.card img{
+    width: 50%;
+}
+.credits{
+    display: flex;
+    gap: 50px;
+}
+.credits ul{
+    list-style: none;
+    font-size: larger;
+    font-weight: 500;
+    line-height: 2.5;
+}
+.proceedpay{
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+}
+.proceedpay input{
+    padding: 11px;
+    width: 200px;
+    border: 1px solid #BC9A61;
+    border-radius: 10px;
+}
+.proceedpay button{
+    background-color: #BC9A61;
+    color: white;
+    font-size: larger;
+    font-weight: 600;
+    border: none;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+.debitcard{
+    display: flex;
+    justify-content: space-evenly;
+}
+.payment{
+    border: 1px solid #b28537;
+    margin-top: 50px;
+    height: 320px;
+    padding: 15px;
+}
+.mailto img{
+    width: 100%;
+}
+.confirmed{
+    text-align: center;
+    padding: 15px;
+    font-size: larger;
+}
+.confirmed img{
+    width: 100px;
+}
+.hundred{
+    font-weight: 600;
+}
+.paycredit{
+    display: none;
+}
+.victory{
+    display: flex;
+    gap: 50px;
+}
+.victoryimg img{
+    width: 700px;
+}
+.regist button{
+    border: none;
+    background-color: #b28537;
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 15px;
+}
+.regist{
+    margin-top: 25px;
+}
+.regist button{
+    cursor: pointer;
+}
+.loginfree input{
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid salmon;
+}
+.medias button{
+    cursor: pointer;
+}
+.createnew p{
+    cursor: pointer;
+}
+.close a{
+    text-decoration: none;
+    color: black;
+}
+.signdetails button{
+    cursor: pointer;
+}
+.already p{
+    cursor: pointer;
+}
+.loginfree button{
+    border: none;
+    background-color: #b28537;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100px;
+    margin-top: 10px;
+}
+.loggedin{
+    
+    background-color: white;
+    width: fit-content;
+}
+.medias{
+    position: absolute;
+    top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    left: 350px;
+    background-color: white;
+    padding: 45px;
+    border-radius: 10px;
+    margin-top: 120px;
+    display: none;
+}
+.logging img{
+    width: 350px;
+    height: 400px;
+}
+.forgot{
+    display: flex;
+    justify-content: space-between;
+}
+.using{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-around;
+}
+.createnew{
+    display: flex;
+    gap: 50px;
+    font-size: small;
+}
+.media{
+    border: 1px solid salmon;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.signed{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    width: fit-content;
+    background-color: white;
+}
+.signup img{
+    width: 350px;
+}
+.close{
+    display: flex;
+    justify-content: space-between;
+}
+.already{
+    display: flex;
+    gap: 100px;
+}
+.signdetails input{
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid salmon;
+}
+.signdetails{
+    width: 330px;
+}
+.signing{
+    position: absolute;
+    top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    left: 350px;
+    background-color: white;
+    padding: 45px;
+    border-radius: 10px;
+    margin-top: 120px;
+    display: none;
+}
+.signbtn button{
+    border: none;
+    padding: 10px;
+    background-color: #b28537;
+    color: white;
+    font-size: large;
+    border-radius: 10px;
+}
+.signbtn{
+    padding-left: 100px;
+}
+.samosa button a{
+    text-decoration: none;
+    color: white;
+}
+.paycredit ul a{
+    text-decoration: none;
+    color: black;
+}
+.resorts a{
+    text-decoration: none;
+    color: black;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
